@@ -28,6 +28,12 @@ ingress:
     nginx.ingress.kubernetes.io/client-body-buffer-size: "16K"
     nginx.ingress.kubernetes.io/proxy-body-size: "20M"
 
+gateway:
+  enabled: true
+  hostnames:
+    - test-checkin.compass.uw.edu
+  maxRequestSize: 20Mi
+
 lifecycle:
   enabled: true
   preStop:
